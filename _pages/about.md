@@ -28,7 +28,7 @@ Animals constantly decide when to leave a food patch and where to go next, often
 * **Modeling of Twitter data**: Work in progress
   
 
-## Computational neuroscience
+## Neuroscience
 
 During my PhD, I developed theoretical models at increasing levels of abstraction to address questions arising from neuroscience experiments:
 
